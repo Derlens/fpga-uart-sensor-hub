@@ -1,0 +1,8 @@
+build/
+*.vcd
+*.fst
+*.out
+__pycache__/
+.pytest_cache/
+parser.out
+parsetab.py
